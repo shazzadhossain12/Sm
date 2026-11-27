@@ -1,0 +1,1 @@
+const express = require(‘express’); Const app = express(); Const PORT = process.env.PORT || 3000; App.get(‘/‘, (req, res) => { res.send(‘Server is running’); }); App.listen(PORT, () => console.log(‘Server ready’));
